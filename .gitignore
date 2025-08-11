@@ -1,0 +1,5 @@
+.env
+.cache
+.vnev/
+cookies.txt
+downloads/
